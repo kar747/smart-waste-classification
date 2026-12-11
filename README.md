@@ -127,3 +127,6 @@ The manual CNN implementation, model training, model comparison, and initial eva
 ## 11. AI Assistance
 
 AI tools were used for learning CNN concepts, understanding implementation steps, debugging code, and improving project documentation. The implementation and experimental results were reviewed and executed by the student.
+
+
+still doing.................................................................................................
